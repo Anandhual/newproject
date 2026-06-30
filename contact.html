@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Xylem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <div class="logo"><span class="material-icons">eco</span> XYLEM</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="index.html#about">About us</a></li>
+      <li><a href="contact.html" class="active">Contact us</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn btn-ghost">Log In</button>
+      <button class="btn btn-primary">Sign Up</button>
+    </div>
+  </nav>
+</header>
+
+<main class="contact-page">
+
+  <div class="contact-head">
+    <h1>Get in Touch</h1>
+    <p>Have questions about our programs? We're here to help you navigate your academic journey and answer any queries you might have.</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- LEFT COLUMN -->
+    <div class="contact-left">
+      <div class="contact-info-card">
+        <h2>Contact Information</h2>
+
+        <div class="contact-row">
+          <div class="contact-icon"><span class="material-icons">call</span></div>
+          <div>
+            <p class="contact-label">Phone</p>
+            <p class="contact-value">+91 12345 67890</p>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon"><span class="material-icons">mail</span></div>
+          <div>
+            <p class="contact-label">Email</p>
+            <p class="contact-value">support@xylemlearning.com</p>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon"><span class="material-icons">location_on</span></div>
+          <div>
+            <p class="contact-label">Address</p>
+            <p class="contact-value">Xylem Learning App Pvt. Ltd.<br>Kochi, Kerala, India - 682020</p>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon"><span class="material-icons">schedule</span></div>
+          <div>
+            <p class="contact-label">Working Hours</p>
+            <p class="contact-value">Mon - Sat: 9:00 AM - 7:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <a href="#" aria-label="Website"><span class="material-icons">public</span></a>
+          <a href="#" aria-label="Videos"><span class="material-icons">video_library</span></a>
+          <a href="#" aria-label="Community"><span class="material-icons">group</span></a>
+        </div>
+      </div>
+
+      <div class="contact-map">
+        <span class="map-pin"><span class="material-icons">near_me</span> Kochi, Kerala</span>
+        <img src="https://www.figma.com/api/mcp/asset/cee0974e-4249-409f-b943-a2864dc2dc48" alt="Map showing Kochi, Kerala location">
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="contact-right">
+      <div class="contact-form-card">
+        <h2>Send Us a Message</h2>
+        <form class="contact-form" onsubmit="event.preventDefault();">
+          <div class="form-row">
+            <div class="field">
+              <input type="text" id="full-name" placeholder="Full Name" required>
+            </div>
+            <div class="field">
+              <input type="email" id="email-address" placeholder="Email Address" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <input type="tel" id="phone-number" placeholder="Phone Number" required>
+            </div>
+            <div class="field field-select">
+              <select id="subject" required>
+                <option value="" disabled selected>Subject</option>
+                <option>Admissions</option>
+                <option>Course Information</option>
+                <option>Fee Structure</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <textarea id="message" placeholder="Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark btn-icon">Send Message <span class="material-icons">send</span></button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- CONTACT PAGE FOOTER -->
+<footer class="footer-contact">
+  <div class="footer-contact-grid">
+    <div class="footer-contact-col">
+      <div class="footer-contact-logo"><span class="material-icons">eco</span> XYLEM</div>
+      <p>Empowering students to achieve their dreams with quality education and expert guidance.</p>
+      <div class="footer-contact-socials">
+        <span class="material-icons">face</span>
+        <span class="material-icons">share</span>
+        <span class="material-icons">language</span>
+      </div>
+    </div>
+    <div class="footer-contact-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="#">Scholarship</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact-col">
+      <h4>Courses</h4>
+      <ul>
+        <li><a href="#">NEET Prep</a></li>
+        <li><a href="#">JEE Prep</a></li>
+        <li><a href="#">KEAM Prep</a></li>
+        <li><a href="#">CUET Prep</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact-col">
+      <h4>Newsletter</h4>
+      <p>Subscribe for latest updates.</p>
+      <form class="footer-contact-newsletter" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit" class="btn btn-dark">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-contact-bottom">
+    <p>© 2024 Xylem Learning App. All rights reserved.</p>
+    <div class="footer-contact-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
